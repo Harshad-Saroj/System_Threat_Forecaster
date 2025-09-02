@@ -14,8 +14,8 @@ Train and test datasets are loaded (train.csv, test.csv).
 
 ## 2. Exploratory Data Analysis (EDA):
 
-Dataset shape, null value analysis, unique value counts.
-Descriptive statistics and feature summaries.
+- Dataset shape, null value analysis, unique value counts.
+- Descriptive statistics and feature summaries.
 
 ## 3. Visualizations:
 
