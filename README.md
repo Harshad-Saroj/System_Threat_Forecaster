@@ -19,16 +19,16 @@ Train and test datasets are loaded (train.csv, test.csv).
 
 ## 3. Visualizations:
 
-Target variable distribution
-Correlation heatmaps
-Numerical feature histograms
-Categorical feature distributions
+- Target variable distribution
+- Correlation heatmaps
+- Numerical feature histograms
+- Categorical feature distributions
 
 ## 4. Feature Engineering & Preprocessing
 
-Handling missing values.
-Encoding categorical features (OneHotEncoding).
-Scaling numerical variables.
+- Handling missing values.
+- Encoding categorical features (OneHotEncoding).
+- Scaling numerical variables.
 
 ## 4. Modeling
 
@@ -42,15 +42,15 @@ Metrics: Accuracy, confusion matrix, precision, recall, F1-score.
 
 ## Tech Stack
 
-Languages: Python
-Libraries:
-Data Handling: pandas, numpy
-Visualization: matplotlib, seaborn
-Machine Learning: scikit-learn
+- Languages: Python
+- Libraries:
+1. Data Handling: pandas, numpy
+2. Visualization: matplotlib, seaborn
+3. Machine Learning: scikit-learn
 
 ## Results
 
-Logistic Regression provided a baseline for comparison.
-SGD and Naive Bayes were implemented for experimentation.
-LightGBM achieved the best accuracy of ~0.63 on the validation/test set.
-Visual analysis showed which features contributed most to predictions.
+- Logistic Regression provided a baseline for comparison.
+- SGD and Naive Bayes were implemented for experimentation.
+- LightGBM achieved the best accuracy of ~0.63 on the validation/test set.
+- Visual analysis showed which features contributed most to predictions.
